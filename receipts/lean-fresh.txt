@@ -1,0 +1,6 @@
+Lean (version 4.30.0, arm64-apple-darwin24.6.0, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+ℹ [2/3] Built Approximation (300ms)
+info: Approximation.lean:30:0: 'Approximation.nonnegative_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Approximation.lean:31:0: 'Approximation.spike_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Approximation.lean:32:0: 'Approximation.no_average_of_least_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3 jobs).

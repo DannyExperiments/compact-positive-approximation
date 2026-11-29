@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite the accompanying manuscript when using this result."
+title: "A compact positive approximation without a lattice order"
+authors:
+  - name: "DannyExperiments"
+keywords:
+  - ordered Banach spaces
+  - vector lattices
+  - compact operators
+  - positive operators
+  - extrapolation spaces
+version: "1.0.0"
+repository-code: "https://github.com/DannyExperiments/compact-positive-approximation"
+doi: "10.5281/zenodo.24649942"
+preferred-citation:
+  type: article
+  title: "A compact positive approximation without a lattice order"
+  authors:
+    - name: "DannyExperiments"
+  doi: "10.5281/zenodo.24649942"

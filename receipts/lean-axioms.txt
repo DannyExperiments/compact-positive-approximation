@@ -1,0 +1,3 @@
+'Approximation.nonnegative_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Approximation.spike_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Approximation.no_average_of_least_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]

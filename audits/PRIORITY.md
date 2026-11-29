@@ -1,0 +1,15 @@
+# Q3643 / #105 — positive compact approximation and reverse-limit companion
+
+**Assessment.** High confidence in the exact scope of both packets. Moderate confidence in novelty of the forward counterexample and lower confidence in priority of the separate companion.
+
+```text
+forward counterexample: Z -- R_n (block n) --> c -- J (weighted sum) --> Z
+                         Z -- S (drop b) --> c
+reverse companion:       JX --> D = closure in the positive-decomposition norm --> C-C
+```
+
+Open Problems 5.1(a)–(b) ask whether a positive bijection $S:Z\to X$ and positive maps satisfying $JR_n\to I_Z$ strongly force the cone span to be a vector lattice, and whether compactness of $J$ changes a negative answer. The parenthetical reverse strong limit is optional. The packet answers both base questions with a single compact $J$, giving $JR_n$ equal to the positive finite truncation that completes the tail by the average of the first two entries. The cone span is the entire target, and the two positive test vectors have no supremum. $R_nJ$ has support in a moving block, so this example leaves the reverse-limit variant open. [Author version, §5](https://arxiv.org/html/2404.02116v4#S5), [Version of record](https://link.springer.com/article/10.1007/s11856-026-2934-3)
+
+Theorem 2.8 assumes order continuity on the source lattice. Its standard norm on $c$ fails that hypothesis. Section 5 discusses extrapolation examples with $X=C[0,1]$; the cited cone spans do yield lattices. Nonlattice order-unit function systems are familiar from Choquet theory. The informative new combination here is the positive Banach-space bijection and simultaneous positive factorizations through one fixed compact map. A targeted search for the original title, problem number, and positive factorization under compactness did not locate an earlier matching construction. [Author version, Theorem 2.8 and §5](https://arxiv.org/html/2404.02116v4), [Choquet theory context](https://web.math.ku.dk/~rordam/manus/Simplex.pdf)
+
+The companion proves the reverse-limit conclusion when the target cone is generating, and proves the modulus conclusion on the positive-decomposition-norm closure $D$ of $JX$ in general. Reverse convergence in the weak operator topology suffices through finite-product convexification. The ambient least-upper-bound comparison is inherited from the source's approach. Uniform Lipschitz control in the decomposition norm extends the comparison from $JX$ to $D$, and the classical closed generating cone decomposition bound identifies $D=Z$ in the generating case. For a general cone, convergence in the ambient norm does not give the required density in the decomposition norm. This is a partial answer to the optional variant, within #105. I found no earlier statement in this exact scope, with remaining uncertainty about general Banach-lattice embeddings and order-completion literature. [Theorem 2.8 and Remark 2.7](https://arxiv.org/html/2404.02116v4#S2), [Andô's decomposition theorem](https://msp.org/pjm/1962/12-4/pjm-v12-n4-p01-s.pdf)

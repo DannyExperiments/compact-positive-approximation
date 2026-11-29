@@ -1,0 +1,95 @@
+{
+  "title": "A positive approximation without a supremum",
+  "stages": [
+    {
+      "heading": "Two positive vectors",
+      "cards": [
+        [
+          "First witness",
+          "(1, 0; ½, ½, …)"
+        ],
+        [
+          "Second witness",
+          "(0, 1; ½, ½, …)"
+        ],
+        [
+          "Target condition",
+          "Tail limit = average of the heads"
+        ]
+      ],
+      "note": "Each witness has tail limit ½, the average of its two head coordinates."
+    },
+    {
+      "heading": "Compare an upper bound at one tail coordinate",
+      "cards": [
+        [
+          "Both heads",
+          "1, 1"
+        ],
+        [
+          "Chosen tail coordinate",
+          "½"
+        ],
+        [
+          "All other tail values",
+          "1"
+        ]
+      ],
+      "note": "This upper bound belongs to the target. Repeat with each tail coordinate in turn."
+    },
+    {
+      "heading": "A least upper bound would have these coordinates",
+      "cards": [
+        [
+          "Both heads",
+          "1, 1"
+        ],
+        [
+          "Every tail value",
+          "½"
+        ],
+        [
+          "Required tail limit",
+          "1"
+        ]
+      ],
+      "note": "The forced coordinates violate the defining average condition. The two witnesses have no supremum."
+    },
+    {
+      "heading": "Approximate each target sequence",
+      "cards": [
+        [
+          "Encode",
+          "Copy first n + 2 coordinates into block n"
+        ],
+        [
+          "Factor",
+          "The fixed J selects the matching block"
+        ],
+        [
+          "Complete",
+          "Fill remaining tail by the head average"
+        ]
+      ],
+      "note": "The block scaling cancels the weight of that block inside J. The truncation error tends to zero."
+    },
+    {
+      "heading": "Read the reverse-limit condition",
+      "cards": [
+        [
+          "Forward limit",
+          "J R_n → I on Z"
+        ],
+        [
+          "Reverse limit",
+          "R_n J is supported in block n"
+        ],
+        [
+          "Companion theorem",
+          "Both limits force a lattice when the cone generates"
+        ]
+      ],
+      "note": "The compact counterexample uses only the forward limit. The companion addresses the stronger hypothesis."
+    }
+  ]
+}

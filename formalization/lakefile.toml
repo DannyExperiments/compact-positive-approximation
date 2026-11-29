@@ -1,0 +1,6 @@
+name = "Approximation"
+version = "1.0.0"
+defaultTargets = ["Approximation"]
+
+[[lean_lib]]
+name = "Approximation"

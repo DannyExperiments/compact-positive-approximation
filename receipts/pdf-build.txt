@@ -1,0 +1,6 @@
+Tectonic 0.17.0, cached resource bundle. Two isolated builds matched byte for byte at SOURCE_DATE_EPOCH=1795910400.
+All references resolved and neither build emitted an overfull-box or BibTeX warning.
+Pages:           2
+Page size:       595.28 x 841.89 pts (A4)
+5c43c13fa1c011d48ed932948a05f59d1bf385204b623496e8b37e6e303208a5  paper/main.pdf
+All rendered manuscript pages visually checked for legibility, layout and references.

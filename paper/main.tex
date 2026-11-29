@@ -1,0 +1,174 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,top=18mm,bottom=18mm,left=25mm,right=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{9}{8}{8}
+\DeclareMathSizes{8}{8}{8}{7}
+\title[Positive compact approximation]{A compact positive approximation without a lattice order}
+\begin{document}
+\begin{abstract}
+We construct a positive compact operator from a Banach lattice into
+an ordered Banach space such that positive factorizations through it
+converge strongly to the identity, even though the target cone spans
+a space that is not a vector lattice. This answers both forward-limit
+questions of Arora, Gl\"uck and Schwenninger. With the additional
+reverse limit we prove a lattice conclusion for generating cones,
+and a closure result for general closed normal cones.
+\end{abstract}
+\maketitle
+
+\section{The forward-limit questions}
+Arora, Gl\"uck and Schwenninger~\cite[Open Problems 5.1]{arora} ask
+whether the span of $Z_+$ must be a vector lattice when $X$ is a
+Banach lattice, $Z$ is an ordered Banach space, and there exist
+positive operators $S:Z\to X$, $J:X\to Z$, and $R_n:Z\to X$ such
+that $S$ is bijective and $JR_n\to I_Z$ strongly. They also ask
+whether compactness of $J$ changes a negative answer.
+Their parenthetical hypothesis $R_nJ\to I_X$ is optional.
+
+\begin{theorem}
+Both forward-limit questions have negative answers. There is an
+example with $X=c$ and with $Z_+$ closed, normal and generating, in
+which $J$ is compact.
+\end{theorem}
+\begin{proof}
+Use real convergent sequences $X=c$ with sup norm and coordinate
+order. Take $Z$ to be the space of tuples $(a,b,t_1,t_2,\ldots)$
+with $\lim_j t_j=(a+b)/2$, also with sup norm and coordinate order.
+It is the kernel of a continuous linear functional on $c$.
+Its cone is closed and normal. It generates $Z$ because the
+all-ones vector belongs to $Z$, and every element becomes
+nonnegative by adding its norm times this vector. The map
+$S(a,b,t_1,\ldots)=(a,t_1,\ldots)$ is positive and bijective:
+the inverse inserts $b=2\lim_jt_j-a$.
+
+The two positive vectors $(1,0,1/2,1/2,\ldots)$ and
+$(0,1,1/2,1/2,\ldots)$ have no supremum. Any upper bound has
+first two coordinates at least one and all tail coordinates at
+least $1/2$. For each $j$ there is an upper bound with first two
+coordinates one, $j$th tail coordinate $1/2$, and all other
+tail coordinates one. A least upper bound must be below all
+these bounds. Its first two coordinates would then equal one
+and its entire tail would equal $1/2$, contradicting the target
+limit condition.
+
+Partition the coordinates of $c$ into successive disjoint blocks
+$B_n$ of length $n+2$, and let $E_n$ extract block $B_n$. Let
+$H_n:\mathbb R^{n+2}\to Z$ fill the unassigned tail using the
+average of its first two input coordinates. Both $E_n$ and $H_n$
+are positive contractions for the sup norms. Define
+\[
+             J=\sum_{n\ge 1}2^{-n}H_nE_n.
+\]
+The series converges in operator norm, and its partial sums are
+positive finite-rank operators. Thus $J$ is positive and compact.
+Put $2^n(a,b,t_1,\ldots,t_n)$ in $B_n$ to define $R_n$ and set all
+other coordinates to zero. Then $R_n$ is positive and bounded
+and disjointness gives
+\[
+ JR_n(a,b,t_1,\ldots)=(a,b,t_1,\ldots,t_n,(a+b)/2,(a+b)/2,\ldots).
+\]
+The sup-norm error tends to zero for every input. This gives the
+forward strong limit. The image of $R_nJ$ is supported in the
+moving block $B_n$, so the reverse limit fails in this example.
+\end{proof}
+
+\section{The optional reverse limit}
+\begin{theorem}
+Let $X$ be a real Banach lattice and $Z$ an ordered real Banach
+space with closed, proper, normal cone $C$. Suppose positive bounded
+maps $J:X\to Z$ and $R_n:Z\to X$ satisfy $JR_n\to I_Z$ strongly
+and $R_nJ\to I_X$ in the weak operator topology. Equip $E=C-C$
+with
+\[
+ d(z)=\inf\{\|a\|+\|b\|:a,b\in C,\ z=a-b\}.
+\]
+Let $D$ be the closure of $JX$ in $(E,d)$. Every $z\in D$ has a
+least upper bound of $z$ and $-z$ in $Z$, which belongs to $D$.
+The space $D$ has a Banach lattice norm equivalent to $d$.
+If $C$ generates $Z$, then $D=Z$.
+\end{theorem}
+\begin{proof}
+The norm $d$ dominates the ambient norm and is complete. Indeed,
+for a series absolutely summable in $d$, choose positive
+decompositions with summably small excess in the defining infimum.
+The two positive series sum in $Z$ and their tails bound the
+$d$-error. Closedness of $C$ keeps their sums in $C$.
+Also $d(Jx)\le 2\|J\|\|x\|$ by decomposing $x=x^+-x^-$.
+
+To handle the weak reverse limit, for each finite $F\subseteq X$,
+integer $N$ and integer $k>0$, choose $P_i$ as a finite convex
+combination of $R_n$ with $n\ge N$, satisfying
+$\max_{x\in F}\|P_iJx-x\|<1/k$. This is possible by applying
+separation to the weak limit in the finite product indexed by $F$.
+Order the triples $(F,N,k)$ by inclusion and increasing integers.
+Then $P_iJ\to I_X$ strongly along this net. The forward limit
+$JP_i\to I_Z$ remains strong, by taking convex combinations from
+tails. The maps remain positive, and
+$\|JP_i\|\le B:=\sup_n\|JR_n\|<\infty$ by uniform boundedness.
+
+Set $F_i(z)=J|P_i z|$ on $E$. For $z-w=a-b$ with $a,b\in C$,
+the lattice triangle inequality yields
+\[
+  -JP_i(a+b)\le F_i(z)-F_i(w)\le JP_i(a+b).
+\]
+Let $M$ be a normality constant. If $-h\le e\le h$, with
+$h\in C$, then $(h+e)/2$ and $(h-e)/2$ both lie between zero and
+$h$ and their difference is $e$. Hence $d(e)\le2M\|h\|$.
+Taking the infimum over decompositions of $z-w$ gives
+\[
+                d(F_i(z)-F_i(w))\le 2MB\,d(z-w).
+\]
+On $JX$ we have $F_i(Jx)\to J|x|$ in $d$ by the strong reverse
+limit, continuity of modulus in $X$, and boundedness of $J$ into
+$(E,d)$. The uniform Lipschitz bound then makes $F_i(z)$ Cauchy
+for every $z\in D$. It converges in $d$ to some $m\in D$.
+
+For each $i$, positivity gives $\pm JP_iz\le F_i(z)$. Whenever
+$u\ge z$ and $u\ge -z$ in $Z$ we also have $F_i(z)\le JP_i u$.
+Closedness of $C$ gives $\pm z\le m\le u$ in the limit. Thus $m$
+is the ambient least upper bound of $z,-z$. The identity
+$z\vee w=(z+w+|z-w|)/2$ now gives a lattice structure on $D$.
+
+As a lattice norm use
+\[
+ q(z)=\inf\{\|h\|:h\in C\cap D,\ -h\le z\le h\}.
+\]
+The admissible $h$ are exactly those above $|z|$, proving
+monotonicity. Addition and rescaling of bounds give the triangle
+inequality and homogeneity. The positive decompositions above
+give $d(z)\le 2M q(z)$, and the bound for $F_i$ with $w=0$ gives
+$q(z)\le\||z|\|\le d(|z|)\le 2MBd(z)$. This proves completeness.
+Finally, when $C$ generates $Z$, And\^o's decomposition theorem
+\cite{ando} makes $d$ equivalent to the ambient norm. The forward
+limit then makes $JX$ dense in $(E,d)=(Z,d)$.
+\end{proof}
+
+The positive bounded bijection $S$ in the source implies normality
+by applying $S$ to $0\le u\le v$ and then the norm inequalities in
+$X$ and $Z$. Thus the generating-cone case addresses the source's
+optional two-sided hypothesis without compactness or order continuity.
+Without the generating assumption the companion establishes the
+claim on $D$; ambient density of $JX$ does not supply density for
+the decomposition norm.
+
+\section{Relation to earlier work}
+Theorem 2.8 of~\cite{arora} assumes order continuity of the norm
+on $X$, which fails for the standard sup norm on $c$. The companion
+reuses the ordered comparison for approximate moduli from that
+theorem and substitutes a uniform decomposition-norm estimate and convergence on the range of $J$
+for the order continuity hypothesis.
+
+\medskip
+\noindent\textbf{Research disclosure.}
+DannyExperiments directed the work. AI systems assisted with development, internal review,
+manuscript preparation, and companion checks. The manuscript has undergone internal review.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}
