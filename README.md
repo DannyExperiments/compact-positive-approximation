@@ -2,6 +2,7 @@
 
 <!-- verification-workflow-badges -->
 [![Repository verification](https://github.com/DannyExperiments/compact-positive-approximation/actions/workflows/verify.yml/badge.svg)](https://github.com/DannyExperiments/compact-positive-approximation/actions/workflows/verify.yml) [![Finite diagnostic](https://github.com/DannyExperiments/compact-positive-approximation/actions/workflows/diagnostics.yml/badge.svg)](https://github.com/DannyExperiments/compact-positive-approximation/actions/workflows/diagnostics.yml) [![Partial Lean check](https://github.com/DannyExperiments/compact-positive-approximation/actions/workflows/lean.yml/badge.svg)](https://github.com/DannyExperiments/compact-positive-approximation/actions/workflows/lean.yml) [![PDF build](https://github.com/DannyExperiments/compact-positive-approximation/actions/workflows/pdf.yml/badge.svg)](https://github.com/DannyExperiments/compact-positive-approximation/actions/workflows/pdf.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24649942.svg)](https://doi.org/10.5281/zenodo.24649942)
 <!-- /verification-workflow-badges -->
 
 One positive compact map suffices to approximate the identity strongly through positive factorizations even when the target cone spans a nonlattice.
